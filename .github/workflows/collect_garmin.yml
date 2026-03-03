@@ -1,0 +1,37 @@
+name: Collect Garmin payload (artifact)
+
+on:
+  schedule:
+    # 22:00 KST = 13:00 UTC
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+
+jobs:
+  collect-garmin:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect Garmin → JSON
+        env:
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+        run: python collectors/garmin_collect.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: garmin-payload
+          path: artifacts/garmin_payload.json
+          if-no-files-found: ignore

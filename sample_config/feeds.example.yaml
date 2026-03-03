@@ -1,0 +1,14 @@
+# Example RSS feeds (edit freely)
+# Keep your real feed list in a private file (feeds.yaml) or a GitHub Secret.
+
+feeds:
+  - name: CISA Alerts
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - name: Federal Register (Technology)
+    url: https://www.federalregister.gov/documents/search.rss?conditions%5Bterm%5D=technology
+  - name: Hacker News
+    url: https://news.ycombinator.com/rss
+  - name: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/index
+  - name: The Verge
+    url: https://www.theverge.com/rss/index.xml

@@ -1,0 +1,36 @@
+name: Collect RSS payload (artifact)
+
+on:
+  schedule:
+    # 08:00 KST = 23:00 UTC (previous day)
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+jobs:
+  collect-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect RSS → JSON
+        env:
+          FEEDS_YAML: sample_config/feeds.example.yaml
+        run: python collectors/rss_collect.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rss-payload
+          path: artifacts/rss_payload.json
+          if-no-files-found: error
