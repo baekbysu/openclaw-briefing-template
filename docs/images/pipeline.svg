@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <style>
+    .box { fill:#0b1020; stroke:#3b82f6; stroke-width:2; rx:14; }
+    .box2 { fill:#0b1020; stroke:#22c55e; stroke-width:2; rx:14; }
+    .txt { fill:#e5e7eb; font: 16px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .sub { fill:#9ca3af; font: 13px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .title { fill:#ffffff; font: 18px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; font-weight:700; }
+    .arrow { stroke:#9ca3af; stroke-width:3; marker-end:url(#m); }
+  </style>
+  <defs>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#9ca3af" />
+    </marker>
+  </defs>
+
+  <rect x="40" y="55" width="280" height="105" class="box" />
+  <text x="65" y="90" class="title">GitHub Actions</text>
+  <text x="65" y="118" class="txt">Collect (no LLM)</text>
+  <text x="65" y="145" class="sub">RSS / Garmin → JSON</text>
+
+  <rect x="350" y="55" width="280" height="105" class="box" />
+  <text x="375" y="90" class="title">Artifacts</text>
+  <text x="375" y="118" class="txt">rss-payload</text>
+  <text x="375" y="145" class="txt">garmin-payload</text>
+
+  <rect x="660" y="55" width="280" height="105" class="box2" />
+  <text x="685" y="90" class="title">OpenClaw Server</text>
+  <text x="685" y="118" class="txt">Analyze + format</text>
+  <text x="685" y="145" class="sub">(LLM + business rules)</text>
+
+  <line x1="320" y1="108" x2="350" y2="108" class="arrow" />
+  <line x1="630" y1="108" x2="660" y2="108" class="arrow" />
+
+  <rect x="350" y="190" width="590" height="110" class="box2" />
+  <text x="375" y="225" class="title">Telegram</text>
+  <text x="375" y="253" class="txt">One human-friendly message</text>
+  <text x="375" y="280" class="sub">No secrets in CI • CI only collects • Server owns delivery</text>
+
+  <line x1="800" y1="160" x2="800" y2="190" class="arrow" />
+</svg>

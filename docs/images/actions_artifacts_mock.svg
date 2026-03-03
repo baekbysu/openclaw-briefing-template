@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <style>
+    .bg { fill:#0b1020; }
+    .panel { fill:#0f172a; stroke:#334155; stroke-width:2; rx:16; }
+    .row { fill:#111c33; stroke:#1f2a44; stroke-width:1; rx:12; }
+    .txt { fill:#e5e7eb; font: 16px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .sub { fill:#9ca3af; font: 13px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .title { fill:#ffffff; font: 18px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; font-weight:700; }
+    .pill { fill:#1d4ed8; }
+    .pill2 { fill:#16a34a; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="980" height="420" />
+
+  <rect class="panel" x="40" y="35" width="900" height="350" />
+  <text x="70" y="75" class="title">Actions run → Artifacts (example)</text>
+  <text x="70" y="102" class="sub">This is a mock screenshot for the README. Your run page will look similar.</text>
+
+  <rect class="row" x="70" y="130" width="840" height="90" />
+  <rect class="pill" x="92" y="156" width="130" height="28" rx="14" />
+  <text x="108" y="176" class="txt">rss-payload</text>
+  <text x="245" y="176" class="txt">rss_payload.json</text>
+  <text x="245" y="202" class="sub">Collected by collect_rss.yml</text>
+
+  <rect class="row" x="70" y="235" width="840" height="90" />
+  <rect class="pill2" x="92" y="261" width="160" height="28" rx="14" />
+  <text x="108" y="281" class="txt">garmin-payload</text>
+  <text x="275" y="281" class="txt">garmin_payload.json</text>
+  <text x="275" y="307" class="sub">Collected by collect_garmin.yml</text>
+
+  <text x="70" y="360" class="sub">Tip: click an artifact name to download it. OpenClaw server uses gh to fetch the latest successful run.</text>
+</svg>

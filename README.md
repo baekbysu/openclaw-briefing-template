@@ -12,6 +12,14 @@ This pattern avoids common failure modes:
 
 ## What’s included
 
+### Diagram (how it works)
+
+![Pipeline diagram](docs/images/pipeline.svg)
+
+### Screenshot-style reference (Artifacts)
+
+![Actions artifacts mock](docs/images/actions_artifacts_mock.svg)
+
 ### Observability (Run Ledger)
 This repo includes a tiny, privacy-aware **Run Ledger** so you can see what ran, what failed, and what was sent.
 
