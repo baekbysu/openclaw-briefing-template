@@ -25,6 +25,10 @@ This repo includes a tiny, privacy-aware **Run Ledger** so you can see what ran,
 
 See: `docs/observability.md`
 
+### Telegram status card helper (optional)
+If you want a single Telegram message that updates in-place (edit) as a task runs, see:
+- `scripts/telegram_status.py`
+
 ### 1) RSS briefing collector (Actions)
 - Collects RSS items (no LLM)
 - Writes `artifacts/rss_payload.json`
