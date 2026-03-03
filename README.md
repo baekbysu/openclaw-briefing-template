@@ -12,6 +12,11 @@ This pattern avoids common failure modes:
 
 ## What’s included
 
+### Observability (Run Ledger)
+This repo includes a tiny, privacy-aware **Run Ledger** so you can see what ran, what failed, and what was sent.
+
+See: `docs/observability.md`
+
 ### 1) RSS briefing collector (Actions)
 - Collects RSS items (no LLM)
 - Writes `artifacts/rss_payload.json`
