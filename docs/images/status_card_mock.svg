@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <style>
+    .bg { fill:#0b1020; }
+    .panel { fill:#0f172a; stroke:#334155; stroke-width:2; rx:16; }
+    .msg { fill:#111c33; stroke:#1f2a44; stroke-width:1; rx:14; }
+    .txt { fill:#e5e7eb; font: 16px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .sub { fill:#9ca3af; font: 13px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .title { fill:#ffffff; font: 18px ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; font-weight:700; }
+    .badge { fill:#1d4ed8; }
+    .badge2 { fill:#16a34a; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="980" height="420" />
+  <rect class="panel" x="40" y="35" width="900" height="350" />
+  <text x="70" y="75" class="title">Telegram status card (example)</text>
+  <text x="70" y="102" class="sub">One message is edited in-place as the task progresses.</text>
+
+  <rect class="msg" x="70" y="130" width="840" height="110" />
+  <rect class="badge" x="92" y="152" width="110" height="28" rx="14" />
+  <text x="108" y="172" class="txt">진행중</text>
+  <text x="220" y="172" class="txt">#R-20260303-081200-1a2b3c 세종시 날씨</text>
+  <text x="92" y="205" class="sub">단계: 2/5 — 데이터 수집</text>
+  <text x="92" y="228" class="sub">작업: Open-Meteo 조회 중…</text>
+
+  <rect class="msg" x="70" y="260" width="840" height="110" />
+  <rect class="badge2" x="92" y="282" width="90" height="28" rx="14" />
+  <text x="108" y="302" class="txt">완료</text>
+  <text x="200" y="302" class="txt">#R-20260303-081200-1a2b3c 세종시 날씨</text>
+  <text x="92" y="335" class="sub">결과: 9.6°C(체감 6.3°C), 강수 0mm …</text>
+  <text x="92" y="358" class="sub">(같은 메시지가 edit되어 '완료'로 바뀜)</text>
+</svg>

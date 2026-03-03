@@ -29,6 +29,27 @@ See: `docs/observability.md`
 If you want a single Telegram message that updates in-place (edit) as a task runs, see:
 - `scripts/telegram_status.py`
 
+![Telegram status card mock](docs/images/status_card_mock.svg)
+
+#### Tip: enable Telegram reply threading (recommended)
+In your OpenClaw config (`~/.openclaw/openclaw.json`), you can enable reply threading so replies stay attached:
+
+```jsonc
+{
+  "channels": {
+    "telegram": {
+      "replyToMode": "all"
+    }
+  }
+}
+```
+
+Then restart the gateway:
+
+```bash
+openclaw gateway restart
+```
+
 ### 1) RSS briefing collector (Actions)
 - Collects RSS items (no LLM)
 - Writes `artifacts/rss_payload.json`
